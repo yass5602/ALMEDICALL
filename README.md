@@ -55,7 +55,7 @@ Règles côté serveur : la clinique ne voit et ne modifie que ses dossiers ; se
 
 ## Mettre en ligne
 
-Le code est le même partout : `server/router.js`, branché sur trois adaptateurs (`dev-server.js`, `api/[...path].js` pour Vercel, `netlify/functions/api.js` pour Netlify).
+Le code est le même partout : `server/router.js`, branché sur trois adaptateurs (`dev-server.js`, `api/index.js` pour Vercel, `netlify/functions/api.js` pour Netlify).
 
 ### Stockage persistant (recommandé : Upstash Redis, offre gratuite)
 

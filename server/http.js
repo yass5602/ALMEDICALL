@@ -20,6 +20,8 @@ function stripPrefix(p) { return p.replace(/^\/\.netlify\/functions\/api/, '').r
 
 async function fromNode(req) {
   const u = new URL(req.url, 'http://localhost');
+  // Vercel : la règle de réécriture (vercel.json) transmet le chemin d'origine dans ?__p=
+  if (u.searchParams.has('__p')) { u.pathname = '/api/' + u.searchParams.get('__p'); u.searchParams.delete('__p'); }
   const raw = req.body !== undefined ? req.body : (req.method === 'GET' || req.method === 'HEAD' ? '' : await readStream(req));
   const proto = (req.headers['x-forwarded-proto'] || 'http').split(',')[0];
   return {
