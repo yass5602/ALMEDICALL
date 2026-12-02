@@ -1,0 +1,11 @@
+{
+  "name": "almedicall-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Démo interactive ALMEDICALL : site patient, interface admin, interface clinique et API REST.",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/api.test.js"
+  },
+  "engines": { "node": ">=18" }
+}

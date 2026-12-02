@@ -1,0 +1,808 @@
+{
+  "_info": "Clients et réservations fictifs de démonstration. Importer via Admin > Réglages > Charger les clients de démo.",
+  "bookings": [
+    {
+      "id": "bd1",
+      "ref": "AM-1060",
+      "demo": true,
+      "status": "demande",
+      "createdAt": "2026-11-04T09:00:00.000Z",
+      "client": {
+        "name": "Samia Benali",
+        "email": "samia.benali@example.com",
+        "phone": "+33 6 22 56 84 17",
+        "country": "Paris, France",
+        "lang": "fr"
+      },
+      "soin": "greffe",
+      "clinicId": "c_tamda",
+      "message": "Opération prévue par mon médecin, besoin d'un avis rapide.",
+      "arrive": "2027-01-30",
+      "depart": "2027-02-02",
+      "flight": "AH 1000",
+      "hotelId": null,
+      "nights": 0,
+      "driverId": "d_yacine",
+      "trips": 4,
+      "quote": {
+        "lines": [],
+        "validUntil": "",
+        "note": "",
+        "sentAt": ""
+      },
+      "appts": [],
+      "pay": {
+        "depositPaid": false,
+        "released": false
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-04T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        }
+      ]
+    },
+    {
+      "id": "bd2",
+      "ref": "AM-1061",
+      "demo": true,
+      "status": "demande",
+      "createdAt": "2026-11-03T09:00:00.000Z",
+      "client": {
+        "name": "Yanis Merabet",
+        "email": "yanis.merabet@example.com",
+        "phone": "+33 6 17 82 25 38",
+        "country": "Marseille, France",
+        "lang": "fr"
+      },
+      "soin": "irm",
+      "clinicId": "c_oliviers",
+      "message": "Je souhaite être logé près de la clinique.",
+      "arrive": "2026-12-24",
+      "depart": "2026-12-26",
+      "flight": "",
+      "hotelId": null,
+      "nights": 0,
+      "driverId": "d_samir",
+      "trips": 4,
+      "quote": {
+        "lines": [],
+        "validUntil": "",
+        "note": "",
+        "sentAt": ""
+      },
+      "appts": [],
+      "pay": {
+        "depositPaid": false,
+        "released": false
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-03T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        }
+      ]
+    },
+    {
+      "id": "bd3",
+      "ref": "AM-1062",
+      "demo": true,
+      "status": "devis_envoye",
+      "createdAt": "2026-11-27T09:00:00.000Z",
+      "client": {
+        "name": "Lina Haddad",
+        "email": "lina.haddad@example.com",
+        "phone": "+33 6 25 83 49 81",
+        "country": "Montréal, Canada",
+        "lang": "fr"
+      },
+      "soin": "laser",
+      "clinicId": "c_oliviers",
+      "message": "Je souhaite être logé près de la clinique.",
+      "arrive": "2027-01-15",
+      "depart": "2027-01-18",
+      "flight": "AH 1000",
+      "hotelId": "h_didouche",
+      "nights": 3,
+      "driverId": null,
+      "trips": 0,
+      "quote": {
+        "lines": [
+          {
+            "label": "Chirurgie laser LASIK",
+            "amount": 1100
+          }
+        ],
+        "validUntil": "2026-12-12",
+        "note": "",
+        "sentAt": "2026-11-28T10:00:00.000Z"
+      },
+      "appts": [
+        {
+          "id": "ap2a",
+          "label": "Consultation",
+          "date": "2027-01-15",
+          "time": "09:00",
+          "done": false
+        },
+        {
+          "id": "ap2b",
+          "label": "Chirurgie laser LASIK",
+          "date": "2027-01-16",
+          "time": "15:00",
+          "done": false
+        }
+      ],
+      "pay": {
+        "depositPaid": false,
+        "released": false
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-27T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-11-28T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        }
+      ]
+    },
+    {
+      "id": "bd4",
+      "ref": "AM-1063",
+      "demo": true,
+      "status": "devis_envoye",
+      "createdAt": "2026-11-17T09:00:00.000Z",
+      "client": {
+        "name": "Omar Diallo",
+        "email": "omar.diallo@example.com",
+        "phone": "+33 6 89 36 73 97",
+        "country": "Dakar, Sénégal",
+        "lang": "fr"
+      },
+      "soin": "irm",
+      "clinicId": "c_phare",
+      "message": "Opération prévue par mon médecin, besoin d'un avis rapide.",
+      "arrive": "2026-12-22",
+      "depart": "2026-12-24",
+      "flight": "TO 4590",
+      "hotelId": null,
+      "nights": 0,
+      "driverId": "d_karim",
+      "trips": 4,
+      "quote": {
+        "lines": [
+          {
+            "label": "IRM et compte rendu",
+            "amount": 115
+          }
+        ],
+        "validUntil": "2026-12-02",
+        "note": "",
+        "sentAt": "2026-11-18T10:00:00.000Z"
+      },
+      "appts": [
+        {
+          "id": "ap3a",
+          "label": "Consultation",
+          "date": "2026-12-22",
+          "time": "14:00",
+          "done": false
+        },
+        {
+          "id": "ap3b",
+          "label": "IRM et compte rendu",
+          "date": "2026-12-23",
+          "time": "10:00",
+          "done": false
+        }
+      ],
+      "pay": {
+        "depositPaid": false,
+        "released": false
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-17T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-11-18T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        }
+      ]
+    },
+    {
+      "id": "bd5",
+      "ref": "AM-1064",
+      "demo": true,
+      "status": "accepte",
+      "createdAt": "2026-11-06T09:00:00.000Z",
+      "client": {
+        "name": "Nora Kaci",
+        "email": "nora.kaci@example.com",
+        "phone": "+33 6 83 48 77 73",
+        "country": "Bruxelles, Belgique",
+        "lang": "fr"
+      },
+      "soin": "bilan",
+      "clinicId": "c_atlas",
+      "message": "Je voyage avec mon épouse, chambre double souhaitée.",
+      "arrive": "2026-12-13",
+      "depart": "2026-12-15",
+      "flight": "TO 4590",
+      "hotelId": null,
+      "nights": 0,
+      "driverId": null,
+      "trips": 0,
+      "quote": {
+        "lines": [
+          {
+            "label": "Bilan de santé complet",
+            "amount": 170
+          }
+        ],
+        "validUntil": "2026-11-21",
+        "note": "",
+        "sentAt": "2026-11-07T10:00:00.000Z"
+      },
+      "appts": [
+        {
+          "id": "ap4a",
+          "label": "Consultation",
+          "date": "2026-12-13",
+          "time": "09:00",
+          "done": false
+        },
+        {
+          "id": "ap4b",
+          "label": "Bilan de santé complet",
+          "date": "2026-12-14",
+          "time": "10:00",
+          "done": false
+        }
+      ],
+      "pay": {
+        "depositPaid": false,
+        "released": false
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-06T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-11-07T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        },
+        {
+          "t": "2026-11-09T11:00:00.000Z",
+          "who": "Client",
+          "msg": "Devis accepté"
+        }
+      ]
+    },
+    {
+      "id": "bd6",
+      "ref": "AM-1065",
+      "demo": true,
+      "status": "confirme",
+      "createdAt": "2026-11-22T09:00:00.000Z",
+      "client": {
+        "name": "Adam Rahmani",
+        "email": "adam.rahmani@example.com",
+        "phone": "+33 6 63 15 95 19",
+        "country": "Londres, Royaume-Uni",
+        "lang": "en"
+      },
+      "soin": "greffe",
+      "clinicId": "c_tamda",
+      "message": "Opération prévue par mon médecin, besoin d'un avis rapide.",
+      "arrive": "2027-01-09",
+      "depart": "2027-01-12",
+      "flight": "AF 1054",
+      "hotelId": "h_hydra",
+      "nights": 3,
+      "driverId": "d_samir",
+      "trips": 4,
+      "quote": {
+        "lines": [
+          {
+            "label": "Greffe FUE",
+            "amount": 1500
+          }
+        ],
+        "validUntil": "2026-12-07",
+        "note": "",
+        "sentAt": "2026-11-23T10:00:00.000Z"
+      },
+      "appts": [
+        {
+          "id": "ap5a",
+          "label": "Consultation",
+          "date": "2027-01-09",
+          "time": "09:00",
+          "done": false
+        },
+        {
+          "id": "ap5b",
+          "label": "Greffe FUE",
+          "date": "2027-01-10",
+          "time": "11:30",
+          "done": false
+        }
+      ],
+      "pay": {
+        "depositPaid": true,
+        "released": false
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-22T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-11-23T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        },
+        {
+          "t": "2026-11-25T11:00:00.000Z",
+          "who": "Client",
+          "msg": "Devis accepté"
+        },
+        {
+          "t": "2026-11-26T15:00:00.000Z",
+          "who": "Admin",
+          "msg": "Acompte reçu, séjour confirmé"
+        }
+      ]
+    },
+    {
+      "id": "bd7",
+      "ref": "AM-1066",
+      "demo": true,
+      "status": "confirme",
+      "createdAt": "2026-10-23T09:00:00.000Z",
+      "client": {
+        "name": "Maya Tounsi",
+        "email": "maya.tounsi@example.com",
+        "phone": "+33 6 99 95 18 17",
+        "country": "Genève, Suisse",
+        "lang": "fr"
+      },
+      "soin": "greffe",
+      "clinicId": "c_phare",
+      "message": "Je souhaite être logé près de la clinique.",
+      "arrive": "2027-01-02",
+      "depart": "2027-01-05",
+      "flight": "AF 1054",
+      "hotelId": null,
+      "nights": 0,
+      "driverId": null,
+      "trips": 0,
+      "quote": {
+        "lines": [
+          {
+            "label": "Greffe FUE",
+            "amount": 1450
+          }
+        ],
+        "validUntil": "2026-11-07",
+        "note": "",
+        "sentAt": "2026-10-24T10:00:00.000Z"
+      },
+      "appts": [
+        {
+          "id": "ap6a",
+          "label": "Consultation",
+          "date": "2027-01-02",
+          "time": "10:30",
+          "done": false
+        },
+        {
+          "id": "ap6b",
+          "label": "Greffe FUE",
+          "date": "2027-01-03",
+          "time": "11:30",
+          "done": false
+        }
+      ],
+      "pay": {
+        "depositPaid": true,
+        "released": false
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-10-23T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-10-24T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        },
+        {
+          "t": "2026-10-26T11:00:00.000Z",
+          "who": "Client",
+          "msg": "Devis accepté"
+        },
+        {
+          "t": "2026-10-27T15:00:00.000Z",
+          "who": "Admin",
+          "msg": "Acompte reçu, séjour confirmé"
+        }
+      ]
+    },
+    {
+      "id": "bd8",
+      "ref": "AM-1067",
+      "demo": true,
+      "status": "en_soins",
+      "createdAt": "2026-11-11T09:00:00.000Z",
+      "client": {
+        "name": "Idriss Ouali",
+        "email": "idriss.ouali@example.com",
+        "phone": "+33 6 31 88 24 73",
+        "country": "Lyon, France",
+        "lang": "fr"
+      },
+      "soin": "facettes",
+      "clinicId": "c_andalouses",
+      "message": "Premier contact, je voudrais un devis complet.",
+      "arrive": "2026-11-29",
+      "depart": "2026-12-05",
+      "flight": "AH 1000",
+      "hotelId": "h_canastel",
+      "nights": 6,
+      "driverId": null,
+      "trips": 0,
+      "quote": {
+        "lines": [
+          {
+            "label": "Facettes céramique, pose",
+            "amount": 1150
+          }
+        ],
+        "validUntil": "2026-11-26",
+        "note": "",
+        "sentAt": "2026-11-12T10:00:00.000Z"
+      },
+      "appts": [
+        {
+          "id": "ap7a",
+          "label": "Consultation",
+          "date": "2026-11-29",
+          "time": "10:30",
+          "done": true
+        },
+        {
+          "id": "ap7b",
+          "label": "Facettes céramique",
+          "date": "2026-11-30",
+          "time": "11:30",
+          "done": false
+        }
+      ],
+      "pay": {
+        "depositPaid": true,
+        "released": true
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-11T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-11-12T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        },
+        {
+          "t": "2026-11-14T11:00:00.000Z",
+          "who": "Client",
+          "msg": "Devis accepté"
+        },
+        {
+          "t": "2026-11-15T15:00:00.000Z",
+          "who": "Admin",
+          "msg": "Acompte reçu, séjour confirmé"
+        }
+      ]
+    },
+    {
+      "id": "bd9",
+      "ref": "AM-1068",
+      "demo": true,
+      "status": "termine",
+      "createdAt": "2026-11-04T09:00:00.000Z",
+      "client": {
+        "name": "Sarah Mansouri",
+        "email": "sarah.mansouri@example.com",
+        "phone": "+33 6 27 65 80 45",
+        "country": "Toulouse, France",
+        "lang": "fr"
+      },
+      "soin": "implant",
+      "clinicId": "c_safir",
+      "message": "Je souhaite être logé près de la clinique.",
+      "arrive": "2026-11-05",
+      "depart": "2026-11-11",
+      "flight": "TO 4590",
+      "hotelId": null,
+      "nights": 0,
+      "driverId": "d_samir",
+      "trips": 4,
+      "quote": {
+        "lines": [
+          {
+            "label": "Pose de l'implant et couronne",
+            "amount": 650
+          }
+        ],
+        "validUntil": "2026-11-19",
+        "note": "",
+        "sentAt": "2026-11-05T10:00:00.000Z"
+      },
+      "appts": [
+        {
+          "id": "ap8a",
+          "label": "Consultation",
+          "date": "2026-11-05",
+          "time": "14:00",
+          "done": true
+        },
+        {
+          "id": "ap8b",
+          "label": "Pose de l'implant et couronne",
+          "date": "2026-11-06",
+          "time": "11:30",
+          "done": true
+        }
+      ],
+      "pay": {
+        "depositPaid": true,
+        "released": true
+      },
+      "report": "Soins réalisés sans complication, contrôle à prévoir.",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-04T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-11-05T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        },
+        {
+          "t": "2026-11-07T11:00:00.000Z",
+          "who": "Client",
+          "msg": "Devis accepté"
+        },
+        {
+          "t": "2026-11-08T15:00:00.000Z",
+          "who": "Admin",
+          "msg": "Acompte reçu, séjour confirmé"
+        }
+      ]
+    },
+    {
+      "id": "bd10",
+      "ref": "AM-1069",
+      "demo": true,
+      "status": "termine",
+      "createdAt": "2026-11-15T09:00:00.000Z",
+      "client": {
+        "name": "Ibrahim Traoré",
+        "email": "ibrahim.traore@example.com",
+        "phone": "+33 6 72 85 33 43",
+        "country": "Abidjan, Côte d'Ivoire",
+        "lang": "fr"
+      },
+      "soin": "facettes",
+      "clinicId": "c_andalouses",
+      "message": "Je voyage avec mon épouse, chambre double souhaitée.",
+      "arrive": "2026-11-18",
+      "depart": "2026-11-24",
+      "flight": "",
+      "hotelId": null,
+      "nights": 0,
+      "driverId": null,
+      "trips": 0,
+      "quote": {
+        "lines": [
+          {
+            "label": "Facettes céramique, pose",
+            "amount": 1150
+          }
+        ],
+        "validUntil": "2026-11-30",
+        "note": "",
+        "sentAt": "2026-11-16T10:00:00.000Z"
+      },
+      "appts": [
+        {
+          "id": "ap9a",
+          "label": "Consultation",
+          "date": "2026-11-18",
+          "time": "09:00",
+          "done": true
+        },
+        {
+          "id": "ap9b",
+          "label": "Facettes céramique",
+          "date": "2026-11-19",
+          "time": "10:00",
+          "done": true
+        }
+      ],
+      "pay": {
+        "depositPaid": true,
+        "released": true
+      },
+      "report": "Soins réalisés sans complication, contrôle à prévoir.",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-15T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-11-16T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        },
+        {
+          "t": "2026-11-18T11:00:00.000Z",
+          "who": "Client",
+          "msg": "Devis accepté"
+        },
+        {
+          "t": "2026-11-19T15:00:00.000Z",
+          "who": "Admin",
+          "msg": "Acompte reçu, séjour confirmé"
+        }
+      ]
+    },
+    {
+      "id": "bd11",
+      "ref": "AM-1070",
+      "demo": true,
+      "status": "refuse",
+      "createdAt": "2026-10-26T09:00:00.000Z",
+      "client": {
+        "name": "Leïla Boudiaf",
+        "email": "leila.boudiaf@example.com",
+        "phone": "+33 6 26 98 75 89",
+        "country": "Dubaï, Émirats arabes unis",
+        "lang": "ar"
+      },
+      "soin": "facettes",
+      "clinicId": "c_safir",
+      "message": "Je souhaite être logé près de la clinique.",
+      "arrive": "2027-01-12",
+      "depart": "2027-01-18",
+      "flight": "",
+      "hotelId": "h_hydra",
+      "nights": 6,
+      "driverId": null,
+      "trips": 0,
+      "quote": {
+        "lines": [
+          {
+            "label": "Facettes céramique, pose",
+            "amount": 1200
+          }
+        ],
+        "validUntil": "2026-11-10",
+        "note": "",
+        "sentAt": "2026-10-27T10:00:00.000Z"
+      },
+      "appts": [],
+      "pay": {
+        "depositPaid": false,
+        "released": false
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-10-26T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-10-27T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        }
+      ]
+    },
+    {
+      "id": "bd12",
+      "ref": "AM-1071",
+      "demo": true,
+      "status": "annule",
+      "createdAt": "2026-11-04T09:00:00.000Z",
+      "client": {
+        "name": "Hakim Zerrouki",
+        "email": "hakim.zerrouki@example.com",
+        "phone": "+33 6 61 17 34 18",
+        "country": "Manchester, Royaume-Uni",
+        "lang": "en"
+      },
+      "soin": "facettes",
+      "clinicId": "c_rhumel",
+      "message": "Radio panoramique disponible, je peux l'envoyer.",
+      "arrive": "2027-01-14",
+      "depart": "2027-01-20",
+      "flight": "TO 4590",
+      "hotelId": "h_coudiat",
+      "nights": 6,
+      "driverId": "d_walid",
+      "trips": 4,
+      "quote": {
+        "lines": [
+          {
+            "label": "Facettes céramique, pose",
+            "amount": 1100
+          }
+        ],
+        "validUntil": "2026-11-19",
+        "note": "",
+        "sentAt": "2026-11-05T10:00:00.000Z"
+      },
+      "appts": [],
+      "pay": {
+        "depositPaid": false,
+        "released": false
+      },
+      "report": "",
+      "notes": "Données fictives de démonstration.",
+      "timeline": [
+        {
+          "t": "2026-11-04T09:00:00.000Z",
+          "who": "Client",
+          "msg": "Demande de devis reçue depuis le site"
+        },
+        {
+          "t": "2026-11-05T10:00:00.000Z",
+          "who": "Clinique",
+          "msg": "Devis envoyé au client"
+        }
+      ]
+    }
+  ]
+}
