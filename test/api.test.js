@@ -3,7 +3,7 @@
 const assert = require('assert');
 const os = require('os'), path = require('path');
 process.env.AM_DATA_FILE = path.join(os.tmpdir(), 'am-test-' + process.pid + '.json');
-const server = require('../server');
+const server = require('../dev-server');
 
 let base, pass = 0;
 async function call(method, url, body, token) {
